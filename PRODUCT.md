@@ -1,8 +1,8 @@
 # Product<!-- impeccable:product-schema 1 -->
 
 > Captured from the project's own documents rather than an interview: every fact below was taken
-> from them (README.md, VISION.md and DIRECTORY.md in this
-> repository; FPA.md, CLIENT.md and the manifests in the protocol and catalog repositories).
+> from them (README.md, VISION.md and DIRECTORY.md in
+> frompt-org/frompt; FPA.md, CLIENT.md and the manifests in the protocol and catalog repositories).
 > Lines marked *(inferred)* are a reading of those documents, not a confirmed answer.
 
 ## Platform

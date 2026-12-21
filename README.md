@@ -3,11 +3,16 @@
 The website for frompt: plain HTML, CSS and a little JavaScript, no build step, no
 framework, no analytics, no third-party requests. Fonts are self-hosted.
 
+This repository holds the site only. What it draws on lives in its own repositories:
+`VISION.md`, `DIRECTORY.md` and `HUB.md` in [frompt-org/frompt](https://github.com/frompt-org/frompt),
+the standard (`FPA.md`) and the tools in [frompt-org/protocol](https://github.com/frompt-org/protocol),
+and the public catalog in [frompt-org/catalog](https://github.com/frompt-org/catalog).
+
 ## Open it
 
 - From disk: open `index.html` in a browser. Every link between pages and every asset path
   is relative, so this works without a server.
-- With a server: `python3 -m http.server 8000 --directory site` from the repository root,
+- With a server: `python3 -m http.server 8000` from the repository root,
   then http://127.0.0.1:8000/.
 
 It is built to be served at the root of `https://frompt.org/`, the canonical address in
@@ -15,7 +20,7 @@ every page's `<link rel="canonical">` and social tags.
 
 The two domains have different jobs. `frompt.org` is where people read: the standard, the
 docs, the directory and these pages. `frompt.dev` is planned as the hub, the address agents
-fetch frompts from (the hub design is a draft, `HUB.md`). Until the hub serves anything,
+fetch frompts from (the hub design is [`HUB.md`](https://github.com/frompt-org/frompt/blob/main/HUB.md)). Until the hub serves anything,
 every `frompt.dev` address answers with a permanent redirect (301) to the same path on
 `frompt.org`.
 
